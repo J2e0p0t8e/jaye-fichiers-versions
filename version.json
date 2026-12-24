@@ -1,0 +1,19 @@
+{
+ "version": "1.1.0",
+ "code": 2,
+ "notes": [
+  "Écran de chargement animé, avec tes dossiers",
+  "Navigation plus fluide : les dossiers glissent dans le sens où l'on va",
+  "Mise à jour dans l'appli (Réglages, Mises à jour), qui continue même appli fermée"
+ ],
+ "apk": {
+  "arm64-v8a": "https://raw.githubusercontent.com/J2e0p0t8e/jaye-fichiers-versions/main/Jaye-Fichiers-arm64-v8a.apk",
+  "armeabi-v7a": "https://raw.githubusercontent.com/J2e0p0t8e/jaye-fichiers-versions/main/Jaye-Fichiers-armeabi-v7a.apk",
+  "x86_64": "https://raw.githubusercontent.com/J2e0p0t8e/jaye-fichiers-versions/main/Jaye-Fichiers-x86_64.apk"
+ },
+ "taille": {
+  "arm64-v8a": 20002239,
+  "armeabi-v7a": 17935239,
+  "x86_64": 21567937
+ }
+}
